@@ -1,6 +1,6 @@
 /* Bloco de importações
 - 1ª linha - Importa o módulo readline na versão que permite usar await.
-- 2ª linha - Desestruturação de um objeto global do node.
+- 2ª linha - Desestruturação de um objeto global do node.js.
 */ 
 
 const readline = require('node:readline/promises');
