@@ -1,9 +1,12 @@
-// Bloco de importações
+/* Bloco de importações
+- 1ª linha - Importa o módulo readline na versão que permite usar await.
+- 2ª linha - Desetruturação de um objeto global do node.
+*/ 
 
 const readline = require('node:readline/promises');
 const { stdin: input, stdout: output } = require('node:process');
 
-//Função auxiliar receber as notas(entradas) e validá-las
+//Função auxiliar para receber as notas (entradas) e validá-las.
 async function lerNota(rl, texto) {
     while (true) {
         const entrada = (await rl.question(texto)).trim();
@@ -16,7 +19,7 @@ async function lerNota(rl, texto) {
     }
 }
 
-// Função principal
+// Função principal - chama a função auxiliar "lerNotas()" e aguarda retorno válido com as notas.
 async function calcularMedia() {
     let n1, n2, n3, recalcular;
 
